@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <title>Document</title>
+</head>
+<body class="container">
+    <div class="row mb-5 text-center mt-5">
+        <label class="fs-1">Formulario de datos</label>
+    </div>
+    <div class="row">
+        <div class="offset-3 col-6">
+            <div class="md-3">
+                <label class="form-label">Elige campos a mostrar:</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="opt-name" checked>
+                    <label class="form-check-label" for="opt-name">Nombre</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="opt-lastname" checked>
+                    <label class="form-check-label" for="opt-lastname">Apellido</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="opt-email" checked>
+                    <label class="form-check-label" for="opt-email">Correo electrónico</label>
+                </div>
+                <div class="form-check mt-2">
+                    <input class="form-check-input" type="checkbox" value="" id="opt-showlist" checked>
+                    <label class="form-check-label" for="opt-showlist">Mostrar lista</label>
+                </div>
+                <hr>
+                <label class="form-label">Elige campos del formulario conjunto:</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="opt-conjunto-company" checked>
+                    <label class="form-check-label" for="opt-conjunto-company">Empresa</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="opt-conjunto-phone" checked>
+                    <label class="form-check-label" for="opt-conjunto-phone">Teléfono</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="opt-conjunto-address" checked>
+                    <label class="form-check-label" for="opt-conjunto-address">Dirección</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="opt-conjunto-countries" checked>
+                    <label class="form-check-label" for="opt-conjunto-countries">Países</label>
+                </div>
+            </div>
+            <div class="d-flex gap-2">
+                <button id="btn-action-form" class="btn btn-primary mt-3">Mostrar otro</button>
+                <button id="btn-action-conjunto" class="btn btn-secondary mt-3">Mostrar conjunto</button>
+            </div>
+        </div>
+    </div>
+    <div id="main-content" class="row mt-4"></div>
+    <div id="main-content-2" class="row mt-4"></div>
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
